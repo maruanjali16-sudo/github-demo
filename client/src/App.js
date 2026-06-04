@@ -42,7 +42,9 @@ const App = () => {
       if (!localStorage.token) store.dispatch({ type: LOGOUT });
     });
   }, []);
+
   console.log("hello");
+  console.log("welcome");
 
   return (
     <Provider store={store}>
